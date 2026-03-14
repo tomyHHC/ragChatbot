@@ -1,8 +1,9 @@
 import os
+from pathlib import Path
 import anthropic
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 SYSTEM_PROMPT = "你是一個專業的AI客服助手。請以友善、準確的態度回答用戶的問題。"
 FIRST_MESSAGE = "嗨！請問有什麼我能為您服務的？"
